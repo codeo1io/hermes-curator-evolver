@@ -8,7 +8,6 @@
 
 ## Fleet context
 
-- upstreams (this repo builds on): agent
 - dependents (changes here affect): (host), maestro
 - graph: evidence-derived (imports/refs/deploy surfaces); advisory
 
@@ -23,7 +22,7 @@
 ### Add test coverage for 3 untested module(s)
 - id: `rm-003` | track: reliability | priority: 89.0 | status: candidate
 - signals: reliability.no_tests:hermes_curator_evolver/hooks.py, reliability.no_tests:hermes_curator_evolver/tools.py, reliability.no_tests:scripts/repro-pass7.py
-- acceptance: Every module in ['hermes_curator_evolver/hooks.py', 'hermes_curator_evolver/tools.py', 'scripts/repro-pass7.py'] has a corresponding test file with at least one passing test
+- acceptance: Every module in `['hermes_curator_evolver/hooks.py', 'hermes_curator_evolver/tools.py', 'scripts/repro-pass7.py']` has a corresponding test file with at least one passing test
 - evidence: full suite green (python -m pytest -q) at HEAD; conductor validation digest validation:v1:<sha> recorded in the shipping PR
 
 ## Closed items
